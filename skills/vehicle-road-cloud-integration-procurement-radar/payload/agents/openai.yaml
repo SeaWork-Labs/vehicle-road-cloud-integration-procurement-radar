@@ -1,0 +1,20 @@
+version: "1.0.0"
+display_name: "车路云一体化招投标商机雷达"
+display_name_en: "Vehicle-Road-Cloud Integration Procurement Radar"
+short_description: "查询车路云一体化、C-V2X、路侧感知、边缘计算及云控平台商机"
+description: "查询车路云一体化建设招采线索，按车端、路侧、通信网络或云控平台协同交付证据区分直接命中、待核验候选与道路土建、普通交管监控、单品设备、云资源及泛智慧交通噪声；默认全国近30天第1页，分析默认近6个月有限样本。"
+default_prompt: "使用 $vehicle-road-cloud-integration-procurement-radar 查询车路云一体化商机，并保留车端、路侧感知、C-V2X、边缘计算、云控平台、测试和验收范围的核验状态。"
+examples_zh:
+  - "查全国近30天车路云一体化建设项目，先看第1页。"
+  - "查江苏智能网联道路、路侧感知、C-V2X 和云控平台商机。"
+  - "分析近6个月车路云一体化中标线索，说明样本和金额口径。"
+examples_en:
+  - "Find nationwide vehicle-road-cloud integration opportunities from the past 30 days, starting with page one."
+  - "Find connected road, roadside perception, C-V2X and cloud control platform opportunities in Jiangsu."
+  - "Analyze six months of vehicle-road-cloud integration awards and state the sample and amount basis."
+interface:
+  display_name: "车路云一体化招投标商机雷达"
+  short_description: "查询车路云一体化、C-V2X、路侧感知、边缘计算及云控平台商机"
+  icon_small: "./assets/icon.png"
+  icon_large: "./assets/icon.svg"
+  default_prompt: "使用 $vehicle-road-cloud-integration-procurement-radar 查询车路云一体化商机。"
